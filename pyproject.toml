@@ -1,0 +1,18 @@
+[project]
+name = "faceanalytics-api"
+version = "0.1.0"
+description = 'Local, consent-gated face analytics service with a FastAPI interface and an in-memory event store.'
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = ['numpy>=1.26', 'fastapi>=0.115', 'uvicorn>=0.30', 'pydantic>=2.7']
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["faceanalytics_api*"]
